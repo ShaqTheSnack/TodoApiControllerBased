@@ -1,0 +1,6 @@
+@TodoApiControllerBased_HostAddress = http://localhost:5014
+
+GET {{TodoApiControllerBased_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
